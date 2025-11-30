@@ -1,0 +1,337 @@
+
+    /* General Styles */
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'spartan', sans-serif;
+    }
+
+body {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #d1d1d1;
+    color: #333;
+    line-height: 1.6;
+}
+
+ .logo {
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+ }
+
+
+/* Header Styles */
+ #header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #d1d1d1;
+    padding: 20px 80px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left:0;
+ }
+h1 {
+    background-color: #53698f;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    font-family: cursive;
+}
+
+#header .logo {
+    width: 200px;
+    display: block;
+    margin:0 auto;
+}
+
+#navbar {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    color: #546e7a;
+}
+
+#navbar li {
+    list-style-type: none; 
+    padding: 0 20px;
+    position: relative;
+}
+
+#navbar li a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    color: black;
+    transition: 0.35s;
+}
+
+.navbar .search-container {
+    margin-left: auto;
+}
+
+#navbar li a:hover,
+#navbar li a.active {
+    color: #ff9900;
+}
+
+#navbar li a.active::after,
+#navbar li a:hover::after {
+    content: "";
+    width: 30%;
+    height: 2px;
+    background: #088178;
+    position: absolute;
+    bottom: -4px;
+    left: 20px;
+}
+
+/* Search Container */
+
+.search-container {
+    position: relative;
+    width: 250px;
+}
+/* Search Input */
+.search-container input[type="text"] {
+    width: 100%;
+    padding: 10px 40px 10px 10px; /* Extra right padding for the icon */
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+    
+.search-bar {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+    
+}
+.search-container .search-icon {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: #888;
+    cursor: pointer;
+}
+
+.search-icon {
+    font-size: 15px;
+    cursor: pointer;
+}
+ 
+/* Main section */
+main {
+  display: flex;
+  flex-wrap: wrap; /* Allow wrapping if necessary on smaller screens */
+  justify-content: space-between;
+  gap: 20px; /* spacing between cards */
+}
+
+/* Social Icons Container */
+.socialIcons {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Added gap between icons */
+}
+
+.socialIcons a{
+    text-decoration: none;
+    font-size: 14px;
+    padding: 10px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease. backgroung-color 0.3s ease;
+    color: white;
+}
+
+/* Brand specific colors */
+
+.socialIcons a.facebook {
+    background-color: #1877F2;
+}
+
+.socialIcons a.twitter {
+    background-color: #1DA1F2;
+}
+
+.socialIcons a.instagram {
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+
+}
+
+.socialIcons a i {
+    font-size: 2em;
+    color: inherit;
+    opacity: 0.9;
+}
+
+.socialIcons a:hover {
+    background-color: #7d7f7fa1;
+    transition: 0.5s;
+}
+
+/* Footer navigation*/
+   .footerNav ul {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+    list-style: none;
+   }
+
+   .footerNav ul li {
+    margin: 20px;
+   }
+
+   .footerNav li {
+    float: left;
+    margin-right: 20px;
+   }
+
+   .footerNav a {
+    text-decoration: none;
+    color: black;
+    transition: color 0.3s ease;
+   }
+
+   .footerNav a:hover {
+    color: #ff9900;
+   }
+
+   .footerBottom {
+    text-align: center;
+    margin-top: 20px;
+   }
+
+   .footerBottom .designer {
+    color: black;
+    font-weight: bold;
+   }
+
+ /* Responsive Design */
+ @media (max-width: 768px) {
+    .logo {
+        width: 1500px;
+    }
+
+    #navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .footercontainer {
+        flex-direction: column;
+        align-items: center;
+    }
+    .footerNav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Card specific designing start */
+    .card-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 100px;
+    }
+}
+
+/* Cards section styles */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* individual card styling */
+
+ .card {
+    width: 325px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2) ;
+}
+.card-container {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 20px;
+
+}
+    .card-container > div {
+        background: linear-gradient(135deg, #e0e0e0, #f5f5f5);
+        background-color: #f9f9f9;
+        border-radius: 15px;
+        box-shadow: 0 6px 10px rgba(0, 0, 0, 0.12);
+        width: 220px;
+        padding: 20px;
+        box-sizing: border-box;
+        flex-shrink: 0;
+        border: 1px solid #e0e0e0;
+    }
+
+    .card-container > div h2 {
+        font-size: 1.5em;
+        margin-bottom: 10px;
+    }
+
+    .card-container > div ul {
+        padding-left: 20px;
+        margin-bottom: 15px;
+    }
+    .card-container > div p a {
+        text-decoration: none;
+        color: #007BFF;
+        font-weight: bold;
+    }
+    .card-container > div img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+ /* about part */
+
+ .about-impact-of-technology {
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+
+ /* about section paragraph */
+section p {
+font-size: 15px;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Impact section styles */
+.about-impact-of-technology {
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+

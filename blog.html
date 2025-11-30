@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Watch - E-commerce</title>
+
+    <!--Font Awesome Link-->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+
+    <!--stylesheet-->
+    <link rel="stylesheet" href="styles/blog.css">
+    <style>
+        body {
+        background-image: url(/images/bkground.jpg);
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card img {
+            max-width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!--Open header section-->
+    <header>
+        <h1>Welcome to Our Blog</h1>
+    </header>
+    <section id="header">
+        <a href="#"><img src ="images/logo.jpg" class="logo" alt="logo"> </a>
+        <!--Navigation Bar-->
+        <div>
+            <ul id="navbar">
+                <li><a href="homeindex.html">Home</a></li>
+                <li><a href="product.html">Product</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="Research.html">Research</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li>
+                    <div class="search-container">
+                        <input type="text" placeholder="Search...">
+                        <div class="search-icon">&#128269; </div>
+         </div>
+        </li>
+        </div>
+        <li><a><i class="far fa-shopping-bag"></i></a></li>
+        </ul>
+        </div>
+        </div>
+    </Section>
+
+    <!--End Header section-->
+
+    <!--Open Main section-->
+
+    <!--Card Containers-->
+    <main>
+        <div class="card-container">
+            <!--About of Watch in Card-->
+
+            <div class="card">
+                <img src ="images/womenwatch.jpg" alt="A modern women's watch"></a>
+                <h2>Impact of Technology</h2>
+                <ul>
+                    <li><b>About Technology:</b> Over the years, the watch industry has evolved significantly due to
+                        technological advancements. Quartz movements have made watches more accurate.
+                    </li>
+                    <span>By Pema Tamang</span> |
+                    <span>January 2025</span>
+                </ul>
+                <p>
+                    <a href="another.html"><b>READ MORE >></b></a>
+            </div>
+
+            <!--Positive Impact Of Technology In watch Industry-->
+             <div class="card">
+                <img src ="images/hearratewatch.jpg" alt="Smartwatch showing health tracking features">
+                <h2>Positive Impact Of Technology</h2>
+                <ul>
+                    <li><b>Smartwatch Innovations:</b> Technology has evolved the watch industry, bringing
+                        numerous positive impacts that have transformed how people preceive and use watches. 
+                    </li>
+                </ul>
+                <p><a href=".html"><b>READ MORE >> </b></a></p>
+            </div>
+
+            <!--Negative Impact Of Technology In Watch Industry-->
+            <div class="card">
+                <img src ="images/negative.jpg" alt="Smartwatch showing negative impact">
+                <h2> Negative Impact Of Technology</h2>
+                <ul>
+                    <li><b>Challanges for traditional watchmakers:</b> The advancement of technology in the watch
+                        industry has brought significant changes, but it also poses negative impacts.
+                    </li>
+                </ul>
+                <p><a href=".html"><b>READ MORE >></b></a></p>
+            </div>
+
+            <!--Boost Sales-->
+            <div class="card">
+                <img src ="images/tech.jpg" alt="Watch of modern era">
+                <h2>Boost Sales</h2>
+                <ul>
+                    <li><b>Tech-driven watch sales:</b> Technology has the potential to significantly boost watch Sales
+                        by enhancing both the product and the customer experience. Smartwatches
+                        equipped with advanced features like fitness
+                    </li>
+                </ul>
+                <p><a href="boost.html"><b>READ MORE >></b></a></p>
+            </div>
+
+            <!--Overall conclusion on Technology in the Watch industry-->
+            <div class="card">
+                <img src ="images/gurkha.jpg" alt="A men wearing watch">
+                <h2>Overall Conclusion</h2>
+                <ul>
+                    <li><b>Evolving Watch Industry:</b> In conclusion, technology is changing the watch industry in
+                        drastic way which has both positive and negative impact.As technology continues to evolve,
+                         we can expect more changes.
+                    </li>
+                </ul>
+                <p><a href=".html"><b>READ MORE >></b></a></p>
+            </div>
+        </div>
+    </main>
+    <!--End Main section-->
+
+    <!--Open Footer section-->
+    <footer>
+        <div class="footercontainer">
+            <div class="socialIcons">
+                <a href="https://facebook.com" class="facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://twitter.com" class="twitter"><i class="fab fa-twitter"></i></a>
+                <a href="https://instagram.com" class="instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+
+            <!--Footer Navigation Bar-->
+            <div class="footerNav">
+                <ul>
+                    <li><a href=".html">Home</a></li>
+                    <li><a href=".html">Product</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href=".html">About Us</a></li>
+                    <li><a href=".html">Research</a></li>
+                </ul>
+            </div>
+            <div class="footerBottom">
+                <p>Copyright&copy; <span id="year"></span> WatchTech Blog | All Rights Reserved. </p>
+            </div>
+        </div>
+    </footer>
+    <!--End Footer section-->
+
+    <!--open Javascript section-->
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+    <!--End of Javascript-->
+
+</body>
+
+</html>
